@@ -115,8 +115,8 @@ export const helperTopics: HelperTopic[] = [
     },
     answer: [
       {
-        hi: 'श्री कपालेश्वर महादेव मंदिर की परंपरा पीढ़ियों की आस्था और मंदिर के संरक्षण से जुड़ी है। मंदिर की विरासत पृष्ठ पर पाँच सर्वराकारों का क्रम प्रस्तुत है — पंडित कानोजी लाल मिश्रा से वर्तमान सर्वराकार श्री त्रिभुवन नारायण मिश्रा तक।',
-        en: 'The tradition of Shri Kapaleshwar Mahadev Temple is tied to generations of devotion and care of the temple. The Temple Legacy page presents the lineage of five Sarvarakars, from Pandit Kanoji Lal Mishra to the present Sarvarakar, Shri Tribhuvan Narayan Mishra.'
+        hi: 'श्री कपालेश्वर महादेव मंदिर की परंपरा पीढ़ियों की आस्था और मंदिर के संरक्षण से जुड़ी है। मंदिर की विरासत पृष्ठ पर सर्वराकारों का क्रम प्रस्तुत है — पंडित कानोजी लाल मिश्रा से वर्तमान सर्वराकार श्री त्रिभुवन नारायण मिश्रा तक।',
+        en: 'The tradition of Shri Kapaleshwar Mahadev Temple is tied to generations of devotion and care of the temple. The Temple Legacy page presents the lineage of Sarvarakars, from Pandit Kanoji Lal Mishra to the present Sarvarakar, Shri Tribhuvan Narayan Mishra.'
       },
       {
         hi: '1894 में मंदिर निर्माण की शुरुआत और उसके पूर्ण होने से जुड़ा संक्षिप्त विवरण इतिहास पृष्ठ पर भी उपलब्ध है।',

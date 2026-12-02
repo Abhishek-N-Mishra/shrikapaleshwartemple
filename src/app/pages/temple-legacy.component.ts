@@ -45,6 +45,9 @@ import { LanguageService } from '../services/language.service';
                     <p class="legacy-service-period">({{ copy.servicePeriodPlaceholder }})</p>
                   }
                   <h3 class="legacy-name">{{ person.name }}</h3>
+                  @if (person.nameSubline) {
+                    <p class="legacy-name-subline">{{ person.nameSubline }}</p>
+                  }
                   @if (person.note) {
                     <p class="legacy-note">{{ person.note }}</p>
                   }
