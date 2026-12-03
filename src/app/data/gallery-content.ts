@@ -158,8 +158,9 @@ export const galleryAlbums: GalleryAlbum[] = [
         '5.jpeg',
         '6.jpeg',
         '7.jpeg',
-        '8.mp4',
-        '9.mp4'
+        '8.jpg',
+        '9.mp4',
+        '10.mp4'
       ],
       { hi: 'श्रावण उत्सव', en: 'Shravan celebrations' }
     )
@@ -186,11 +187,15 @@ export const galleryAlbums: GalleryAlbum[] = [
       hi: 'सेंगुर नदी के किनारे स्थित मंदिर के शांत और सुरम्य प्राकृतिक परिवेश की झलक।',
       en: 'The serene natural surroundings of the temple, nestled near the Sengur River.'
     },
-    cover: 'assets/gallery/surroundings/1.jpg',
-    items: albumItemsFromFiles('surroundings', ['1.jpg', '2.jpg'], {
-      hi: 'मंदिर का प्राकृतिक परिवेश',
-      en: 'Temple surroundings'
-    })
+    cover: 'assets/gallery/surroundings/7.jpg',
+    items: albumItemsFromFiles(
+      'surroundings',
+      ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg', '7.jpg', '8.mp4'],
+      {
+        hi: 'मंदिर का प्राकृतिक परिवेश',
+        en: 'Temple surroundings'
+      }
+    )
   },
   {
     id: 'evening-aarti',
