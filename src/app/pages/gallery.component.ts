@@ -137,15 +137,20 @@ export class GalleryComponent {
   }
 
   closeAlbum(): void {
-    this.pauseActiveVideo();
+    this.stopLightboxVideo();
     this.activeAlbum.set(null);
+    this.activeIndex.set(0);
   }
 
-  private pauseActiveVideo(): void {
-    const video = this.galleryVideo()?.nativeElement;
-    if (video) {
-      video.pause();
+  private stopLightboxVideo(): void {
+    const video =
+      this.galleryVideo()?.nativeElement ??
+      document.querySelector<HTMLVideoElement>('.gallery-lightbox video');
+    if (!video) {
+      return;
     }
+    video.pause();
+    video.currentTime = 0;
   }
 
   private playActiveVideo(): void {
@@ -168,19 +173,24 @@ export class GalleryComponent {
   }
 
   nextPhoto(): void {
-    const album = this.activeAlbum();
-    if (!album) {
-      return;
-    }
-    this.activeIndex.update((index) => (index + 1) % album.items.length);
+    this.advanceLightbox(1);
   }
 
   prevPhoto(): void {
+    this.advanceLightbox(-1);
+  }
+
+  private advanceLightbox(delta: number): void {
     const album = this.activeAlbum();
     if (!album) {
       return;
     }
-    this.activeIndex.update((index) => (index - 1 + album.items.length) % album.items.length);
+    const current = album.items[this.activeIndex()];
+    if (current?.kind === 'video') {
+      this.stopLightboxVideo();
+    }
+    const len = album.items.length;
+    this.activeIndex.update((index) => (index + delta + len) % len);
   }
 
   @HostListener('document:keydown', ['$event'])
