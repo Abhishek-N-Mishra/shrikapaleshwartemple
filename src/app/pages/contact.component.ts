@@ -120,7 +120,7 @@ export class ContactComponent {
       return;
     }
     const root = document.documentElement;
-    const header = parseFloat(getComputedStyle(root).getPropertyValue('--header-row')) || 98;
+    const header = parseFloat(getComputedStyle(root).getPropertyValue('--header-row')) || 90;
     const ticker = parseFloat(getComputedStyle(root).getPropertyValue('--ticker-h')) || 40;
     const offset = header + ticker + 24;
     const top = el.getBoundingClientRect().top + window.scrollY - offset;

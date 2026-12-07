@@ -17,7 +17,7 @@
   --shadow: 0 16px 40px rgba(58, 36, 16, .10);
   --shadow-soft: 0 8px 24px rgba(58, 36, 16, .07);
   --radius: 14px;
-  --header-row: 98px;
+  --header-row: 90px;
   --ticker-h: 40px;
 }
 
@@ -2027,7 +2027,7 @@ app-page-closing .page-closing-mantra .about-mantra {
 
 .upi-card-details {
   text-align: center;
-  transform: translateX(-164px);
+  transform: translateX(-92px);
 }
 
 .upi-card .upi-label {
@@ -2058,7 +2058,7 @@ app-page-closing .page-closing-mantra .about-mantra {
   width: 200px;
   aspect-ratio: 1;
   border-radius: 10px;
-  transform: translateX(-152px);
+  transform: translateX(-56px);
 }
 
 .upi-qr-frame {
@@ -2561,7 +2561,7 @@ a.social-icon:hover {
 }
 
 @media (max-width: 1200px) {
-  :root { --header-row: 88px; }
+  :root { --header-row: 82px; }
   .menu-toggle { display: block; }
   .main-nav {
     position: absolute;
