@@ -2544,10 +2544,20 @@ a.social-icon:hover {
 .site-footer .footer-note { color: #8d8680; font-size: 0.75rem; }
 
 /* ========== Responsive ========== */
+/* Scaled 14″ FHD (1920×1080 @ 125–150%) often lands here — tighter header so nav + brand fit in one row */
+@media (max-width: 1400px) {
+  .header-inner { gap: 12px; }
+  .brand-mark { width: 48px; height: 48px; }
+  .brand-text strong { font-size: 1.125rem; }
+  html[lang="en"] .brand-text strong { font-size: 1rem; }
+  .brand-text small { display: none; }
+  .main-nav a,
+  .nav-parent { padding-inline: 6px; font-size: 0.8125rem; }
+  .lang-switch button { min-height: 30px; padding: 0 9px; font-size: 0.75rem; }
+}
+
 @media (max-width: 1280px) {
   .header-trident { display: none; }
-  .main-nav a,
-  .nav-parent { padding-inline: 8px; font-size: 0.875rem; }
 }
 
 @media (max-width: 1200px) {
